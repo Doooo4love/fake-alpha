@@ -14,7 +14,9 @@ CSV in, one report out.
 ## Quick start
 
 ```bash
-pip install fake-alpha
+git clone https://github.com/Doooo4love/fake-alpha
+cd fake-alpha
+pip install .
 fake-alpha returns.csv --trials 200
 ```
 
