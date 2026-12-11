@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fake-alpha"
+version = "0.1.0"
+description = "Audit a backtest return series for look-ahead, missing costs, and overfitting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["backtest", "sharpe", "quant", "overfitting", "deflated-sharpe"]
+dependencies = []
+
+[project.scripts]
+fake-alpha = "fake_alpha.cli:main"
+
+[tool.setuptools]
+packages = ["fake_alpha"]
